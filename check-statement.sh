@@ -17,9 +17,16 @@
 set -uo pipefail
 BOARD="${1:-}"; REF="${2:-}"
 
+# Single-board callers (CI helpers, reviewers) pass a git ref as the only
+# argument. If the first argument is not a board name, treat it as the ref and
+# check every board at it.
+if [ -n "$BOARD" ] && ! awk -F'\t' -v b="$BOARD" '$1==b{f=1} END{exit !f}' boards.tsv; then
+  REF="$BOARD"; BOARD=""
+fi
+
 if [ -z "$BOARD" ]; then
   rc=0
-  while IFS=$'\t' read -r b _; do ./check-statement.sh "$b" || rc=1; done < boards.tsv
+  while IFS=$'\t' read -r b _; do ./check-statement.sh "$b" "$REF" || rc=1; done < boards.tsv
   exit $rc
 fi
 
