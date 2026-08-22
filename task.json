@@ -64,7 +64,7 @@
       "title": "Cramér's decomposition theorem in Lean — a normal sum forces normal summands",
       "statementFile": "CramerDecomposition.lean",
       "theorem": "CramerDecomposition.cramerDecomposition",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
     },
     {
       "board": "Bernstein",
@@ -73,7 +73,7 @@
       "title": "Bernstein's theorem in Lean — independence of sum and difference forces normality",
       "statementFile": "Bernstein.lean",
       "theorem": "Bernstein.bernstein",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
     },
     {
       "board": "EntireLog",
@@ -82,7 +82,7 @@
       "title": "A zero-free entire function has an entire logarithm — in Lean",
       "statementFile": "EntireLog.lean",
       "theorem": "EntireLog.exists_entire_log",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
     },
     {
       "board": "EntireOrderTwo",
@@ -91,7 +91,7 @@
       "title": "Zero-free entire of order ≤ 2 is exp of a degree-≤2 polynomial — in Lean",
       "statementFile": "EntireOrderTwo.lean",
       "theorem": "EntireOrderTwo.eq_exp_quadratic_of_growth",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
     },
     {
       "board": "SummandMoments",
@@ -100,7 +100,7 @@
       "title": "A summand of a Gaussian has exponential moments of every order — in Lean",
       "statementFile": "SummandMoments.lean",
       "theorem": "SummandMoments.integrableExpSet_eq_univ",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
     },
     {
       "board": "QuadraticFE",
@@ -109,7 +109,7 @@
       "title": "Continuous solutions of the quadratic functional equation — in Lean",
       "statementFile": "QuadraticFE.lean",
       "theorem": "QuadraticFE.eq_quadratic_of_parallelogram",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
     }
   ],
   "submission": {
