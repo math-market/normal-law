@@ -1,0 +1,6 @@
+CramerDecomposition	CramerDecomposition.lean	CramerDecomposition.cramerDecomposition	01a016a5-870b-7a5e-b4e4-e0ef62f1231a
+Bernstein	Bernstein.lean	Bernstein.bernstein	01a017aa-7de9-706b-93f7-771855c1cf74
+EntireLog	EntireLog.lean	EntireLog.exists_entire_log	01a020fa-f61e-7f3b-9bb8-d8c8f6578210
+EntireOrderTwo	EntireOrderTwo.lean	EntireOrderTwo.eq_exp_quadratic_of_growth	01a020fa-f805-7f91-9c7b-dbafb443bd66
+SummandMoments	SummandMoments.lean	SummandMoments.integrableExpSet_eq_univ	01a020fa-f99f-7cb4-b04e-3b23fef3cc30
+QuadraticFE	QuadraticFE.lean	QuadraticFE.eq_quadratic_of_parallelogram	01a020fa-fb25-7875-9447-0216c090e263

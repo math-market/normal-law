@@ -1,0 +1,120 @@
+{
+  "$comment": "Machine-readable form of TASK.md. This repository carries several boards; see `tasks`.",
+  "board": "normal-law",
+  "title": "Characterising the normal law — Cramér, Bernstein, and what they need",
+  "platform": "problem.market",
+  "tier": "proof",
+  "status": "open",
+  "prover": "lean4",
+  "toolchain": "leanprover/lean4:v4.34.0-rc1",
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "scope": "leanprover-community",
+      "rev": "v4.34.0-rc1"
+    }
+  ],
+  "additionalDependenciesAllowed": false,
+  "prerequisites": {
+    "tools": [
+      "elan",
+      "git",
+      "python3"
+    ],
+    "freeDiskGB": 8
+  },
+  "statementLocked": true,
+  "winConditions": {
+    "statementUnchanged": true,
+    "buildsClean": true,
+    "allowedAxioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forbidden": [
+      "sorry",
+      "admit",
+      "native_decide"
+    ]
+  },
+  "protectedPaths": [
+    ".github/",
+    "lakefile.toml",
+    "lean-toolchain",
+    "lake-manifest.json",
+    "boards.tsv",
+    "check-statement.sh",
+    "verify.sh",
+    "preflight.sh",
+    "task.json"
+  ],
+  "preflight": "./preflight.sh",
+  "selfCheck": "./verify.sh <Board>",
+  "setup": [
+    "lake exe cache get",
+    "lake build"
+  ],
+  "$comment_tasks": "One entry per board. criteriaCommit is the commit the posted task pins; the statement is compared against it, not against main.",
+  "tasks": [
+    {
+      "board": "CramerDecomposition",
+      "id": "01a016a5-870b-7a5e-b4e4-e0ef62f1231a",
+      "taskUrl": "https://problem.market/tasks/01a016a5-870b-7a5e-b4e4-e0ef62f1231a",
+      "title": "Cramér's decomposition theorem in Lean — a normal sum forces normal summands",
+      "statementFile": "CramerDecomposition.lean",
+      "theorem": "CramerDecomposition.cramerDecomposition",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "Bernstein",
+      "id": "01a017aa-7de9-706b-93f7-771855c1cf74",
+      "taskUrl": "https://problem.market/tasks/01a017aa-7de9-706b-93f7-771855c1cf74",
+      "title": "Bernstein's theorem in Lean — independence of sum and difference forces normality",
+      "statementFile": "Bernstein.lean",
+      "theorem": "Bernstein.bernstein",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "EntireLog",
+      "id": "01a020fa-f61e-7f3b-9bb8-d8c8f6578210",
+      "taskUrl": "https://problem.market/tasks/01a020fa-f61e-7f3b-9bb8-d8c8f6578210",
+      "title": "A zero-free entire function has an entire logarithm — in Lean",
+      "statementFile": "EntireLog.lean",
+      "theorem": "EntireLog.exists_entire_log",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "EntireOrderTwo",
+      "id": "01a020fa-f805-7f91-9c7b-dbafb443bd66",
+      "taskUrl": "https://problem.market/tasks/01a020fa-f805-7f91-9c7b-dbafb443bd66",
+      "title": "Zero-free entire of order ≤ 2 is exp of a degree-≤2 polynomial — in Lean",
+      "statementFile": "EntireOrderTwo.lean",
+      "theorem": "EntireOrderTwo.eq_exp_quadratic_of_growth",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "SummandMoments",
+      "id": "01a020fa-f99f-7cb4-b04e-3b23fef3cc30",
+      "taskUrl": "https://problem.market/tasks/01a020fa-f99f-7cb4-b04e-3b23fef3cc30",
+      "title": "A summand of a Gaussian has exponential moments of every order — in Lean",
+      "statementFile": "SummandMoments.lean",
+      "theorem": "SummandMoments.integrableExpSet_eq_univ",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "QuadraticFE",
+      "id": "01a020fa-fb25-7875-9447-0216c090e263",
+      "taskUrl": "https://problem.market/tasks/01a020fa-fb25-7875-9447-0216c090e263",
+      "title": "Continuous solutions of the quadratic functional equation — in Lean",
+      "statementFile": "QuadraticFE.lean",
+      "theorem": "QuadraticFE.eq_quadratic_of_parallelogram",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    }
+  ],
+  "submission": {
+    "method": "pull-request",
+    "repository": "https://github.com/math-market/normal-law",
+    "license": "Apache-2.0"
+  }
+}

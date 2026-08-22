@@ -1,0 +1,25 @@
+name = "normal-law"
+defaultTargets = ["CramerDecomposition", "Bernstein", "EntireLog", "EntireOrderTwo", "SummandMoments", "QuadraticFE"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0-rc1"
+
+[[lean_lib]]
+name = "CramerDecomposition"
+
+[[lean_lib]]
+name = "Bernstein"
+
+[[lean_lib]]
+name = "EntireLog"
+
+[[lean_lib]]
+name = "EntireOrderTwo"
+
+[[lean_lib]]
+name = "SummandMoments"
+
+[[lean_lib]]
+name = "QuadraticFE"
