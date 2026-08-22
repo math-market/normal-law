@@ -1,4 +1,4 @@
-<!-- problem.market task 01a020fa-f805-7f91-9c7b-dbafb443bd66 · statement file EntireOrderTwo.lean · theorem EntireOrderTwo.eq_exp_quadratic_of_growth -->
+<!-- problem.market task 01a027a5-9dab-7b26-bcfb-3d99fa76f8a2 (supersedes 01a020fa-f805-7f91-9c7b-dbafb443bd66) · statement file EntireOrderTwo.lean · theorem EntireOrderTwo.eq_exp_quadratic_of_growth -->
 
 ## The problem
 

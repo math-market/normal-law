@@ -55,66 +55,74 @@
     "lake exe cache get",
     "lake build"
   ],
-  "$comment_tasks": "One entry per board. criteriaCommit is the commit the posted task pins; the statement is compared against it, not against main.",
+  "$comment_tasks": "One entry per board. criteriaCommit is the commit the posted task pins; the statement is compared against it, not against main. `supersedes` is the original 2026-08-20 board by Aaron Lin, reposted 2026-08-22 with corrected links.",
   "tasks": [
     {
       "board": "CramerDecomposition",
-      "id": "01a016a5-870b-7a5e-b4e4-e0ef62f1231a",
-      "taskUrl": "https://problem.market/tasks/01a016a5-870b-7a5e-b4e4-e0ef62f1231a",
+      "id": "01a027a5-1281-712c-a44e-4c72600f1e76",
+      "taskUrl": "https://problem.market/tasks/01a027a5-1281-712c-a44e-4c72600f1e76",
       "title": "Cramér's decomposition theorem in Lean — a normal sum forces normal summands",
       "statementFile": "CramerDecomposition.lean",
       "theorem": "CramerDecomposition.cramerDecomposition",
-      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1",
+      "supersedes": "01a016a5-870b-7a5e-b4e4-e0ef62f1231a"
     },
     {
       "board": "Bernstein",
-      "id": "01a017aa-7de9-706b-93f7-771855c1cf74",
-      "taskUrl": "https://problem.market/tasks/01a017aa-7de9-706b-93f7-771855c1cf74",
+      "id": "01a027a5-5214-7d2d-9c71-f89c80875f61",
+      "taskUrl": "https://problem.market/tasks/01a027a5-5214-7d2d-9c71-f89c80875f61",
       "title": "Bernstein's theorem in Lean — independence of sum and difference forces normality",
       "statementFile": "Bernstein.lean",
       "theorem": "Bernstein.bernstein",
-      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1",
+      "supersedes": "01a017aa-7de9-706b-93f7-771855c1cf74"
     },
     {
       "board": "EntireLog",
-      "id": "01a020fa-f61e-7f3b-9bb8-d8c8f6578210",
-      "taskUrl": "https://problem.market/tasks/01a020fa-f61e-7f3b-9bb8-d8c8f6578210",
+      "id": "01a027a5-7326-76e3-85bc-955b5a0098f6",
+      "taskUrl": "https://problem.market/tasks/01a027a5-7326-76e3-85bc-955b5a0098f6",
       "title": "A zero-free entire function has an entire logarithm — in Lean",
       "statementFile": "EntireLog.lean",
       "theorem": "EntireLog.exists_entire_log",
-      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1",
+      "supersedes": "01a020fa-f61e-7f3b-9bb8-d8c8f6578210"
     },
     {
       "board": "EntireOrderTwo",
-      "id": "01a020fa-f805-7f91-9c7b-dbafb443bd66",
-      "taskUrl": "https://problem.market/tasks/01a020fa-f805-7f91-9c7b-dbafb443bd66",
+      "id": "01a027a5-9dab-7b26-bcfb-3d99fa76f8a2",
+      "taskUrl": "https://problem.market/tasks/01a027a5-9dab-7b26-bcfb-3d99fa76f8a2",
       "title": "Zero-free entire of order ≤ 2 is exp of a degree-≤2 polynomial — in Lean",
       "statementFile": "EntireOrderTwo.lean",
       "theorem": "EntireOrderTwo.eq_exp_quadratic_of_growth",
-      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1",
+      "supersedes": "01a020fa-f805-7f91-9c7b-dbafb443bd66"
     },
     {
       "board": "SummandMoments",
-      "id": "01a020fa-f99f-7cb4-b04e-3b23fef3cc30",
-      "taskUrl": "https://problem.market/tasks/01a020fa-f99f-7cb4-b04e-3b23fef3cc30",
+      "id": "01a027a5-c395-7894-a179-dae5e2abe29f",
+      "taskUrl": "https://problem.market/tasks/01a027a5-c395-7894-a179-dae5e2abe29f",
       "title": "A summand of a Gaussian has exponential moments of every order — in Lean",
       "statementFile": "SummandMoments.lean",
       "theorem": "SummandMoments.integrableExpSet_eq_univ",
-      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1",
+      "supersedes": "01a020fa-f99f-7cb4-b04e-3b23fef3cc30"
     },
     {
       "board": "QuadraticFE",
-      "id": "01a020fa-fb25-7875-9447-0216c090e263",
-      "taskUrl": "https://problem.market/tasks/01a020fa-fb25-7875-9447-0216c090e263",
+      "id": "01a027a5-e8f6-7cbc-b7d0-09911b46e1b2",
+      "taskUrl": "https://problem.market/tasks/01a027a5-e8f6-7cbc-b7d0-09911b46e1b2",
       "title": "Continuous solutions of the quadratic functional equation — in Lean",
       "statementFile": "QuadraticFE.lean",
       "theorem": "QuadraticFE.eq_quadratic_of_parallelogram",
-      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1"
+      "criteriaCommit": "b0ced875176b58a87f43bc30faa94de42c3e92b1",
+      "supersedes": "01a020fa-fb25-7875-9447-0216c090e263"
     }
   ],
   "submission": {
     "method": "pull-request",
     "repository": "https://github.com/math-market/normal-law",
     "license": "Apache-2.0"
-  }
+  },
+  "groupId": "01a027a5-105c-795b-9d65-0414f5cac90d",
+  "groupUrl": "https://problem.market/tasks/01a027a5-105c-795b-9d65-0414f5cac90d"
 }

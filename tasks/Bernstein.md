@@ -1,4 +1,4 @@
-<!-- problem.market task 01a017aa-7de9-706b-93f7-771855c1cf74 · statement file Bernstein.lean · theorem Bernstein.bernstein -->
+<!-- problem.market task 01a027a5-5214-7d2d-9c71-f89c80875f61 (supersedes 01a017aa-7de9-706b-93f7-771855c1cf74) · statement file Bernstein.lean · theorem Bernstein.bernstein -->
 
 # Bernstein's theorem, in Lean
 

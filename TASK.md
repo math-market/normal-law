@@ -6,12 +6,12 @@ project, one toolchain and one Mathlib revision (`v4.34.0-rc1`) so that a solver
 
 | board | statement file | theorem | task |
 |---|---|---|---|
-| [Cramér's decomposition theorem in Lean — a normal sum forces normal summands](tasks/CramerDecomposition.md) | [`CramerDecomposition.lean`](CramerDecomposition.lean) | `CramerDecomposition.cramerDecomposition` | [01a016a5…](https://problem.market/tasks/01a016a5-870b-7a5e-b4e4-e0ef62f1231a) |
-| [Bernstein's theorem in Lean — independence of sum and difference forces normality](tasks/Bernstein.md) | [`Bernstein.lean`](Bernstein.lean) | `Bernstein.bernstein` | [01a017aa…](https://problem.market/tasks/01a017aa-7de9-706b-93f7-771855c1cf74) |
-| [A zero-free entire function has an entire logarithm — in Lean](tasks/EntireLog.md) | [`EntireLog.lean`](EntireLog.lean) | `EntireLog.exists_entire_log` | [01a020fa…](https://problem.market/tasks/01a020fa-f61e-7f3b-9bb8-d8c8f6578210) |
-| [Zero-free entire of order ≤ 2 is exp of a degree-≤2 polynomial — in Lean](tasks/EntireOrderTwo.md) | [`EntireOrderTwo.lean`](EntireOrderTwo.lean) | `EntireOrderTwo.eq_exp_quadratic_of_growth` | [01a020fa…](https://problem.market/tasks/01a020fa-f805-7f91-9c7b-dbafb443bd66) |
-| [A summand of a Gaussian has exponential moments of every order — in Lean](tasks/SummandMoments.md) | [`SummandMoments.lean`](SummandMoments.lean) | `SummandMoments.integrableExpSet_eq_univ` | [01a020fa…](https://problem.market/tasks/01a020fa-f99f-7cb4-b04e-3b23fef3cc30) |
-| [Continuous solutions of the quadratic functional equation — in Lean](tasks/QuadraticFE.md) | [`QuadraticFE.lean`](QuadraticFE.lean) | `QuadraticFE.eq_quadratic_of_parallelogram` | [01a020fa…](https://problem.market/tasks/01a020fa-fb25-7875-9447-0216c090e263) |
+| [Cramér's decomposition theorem in Lean — a normal sum forces normal summands](tasks/CramerDecomposition.md) | [`CramerDecomposition.lean`](CramerDecomposition.lean) | `CramerDecomposition.cramerDecomposition` | [01a027a5…](https://problem.market/tasks/01a027a5-1281-712c-a44e-4c72600f1e76) |
+| [Bernstein's theorem in Lean — independence of sum and difference forces normality](tasks/Bernstein.md) | [`Bernstein.lean`](Bernstein.lean) | `Bernstein.bernstein` | [01a027a5…](https://problem.market/tasks/01a027a5-5214-7d2d-9c71-f89c80875f61) |
+| [A zero-free entire function has an entire logarithm — in Lean](tasks/EntireLog.md) | [`EntireLog.lean`](EntireLog.lean) | `EntireLog.exists_entire_log` | [01a027a5…](https://problem.market/tasks/01a027a5-7326-76e3-85bc-955b5a0098f6) |
+| [Zero-free entire of order ≤ 2 is exp of a degree-≤2 polynomial — in Lean](tasks/EntireOrderTwo.md) | [`EntireOrderTwo.lean`](EntireOrderTwo.lean) | `EntireOrderTwo.eq_exp_quadratic_of_growth` | [01a027a5…](https://problem.market/tasks/01a027a5-9dab-7b26-bcfb-3d99fa76f8a2) |
+| [A summand of a Gaussian has exponential moments of every order — in Lean](tasks/SummandMoments.md) | [`SummandMoments.lean`](SummandMoments.lean) | `SummandMoments.integrableExpSet_eq_univ` | [01a027a5…](https://problem.market/tasks/01a027a5-c395-7894-a179-dae5e2abe29f) |
+| [Continuous solutions of the quadratic functional equation — in Lean](tasks/QuadraticFE.md) | [`QuadraticFE.lean`](QuadraticFE.lean) | `QuadraticFE.eq_quadratic_of_parallelogram` | [01a027a5…](https://problem.market/tasks/01a027a5-e8f6-7cbc-b7d0-09911b46e1b2) |
 
 Every board is proof-tier: close the `sorry` keeping the statement verbatim; sorry-free;
 axiom-clean; `lake build` green; Mathlib only. Run `./verify.sh <Board>` for one board or

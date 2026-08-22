@@ -1,4 +1,4 @@
-<!-- problem.market task 01a020fa-fb25-7875-9447-0216c090e263 · statement file QuadraticFE.lean · theorem QuadraticFE.eq_quadratic_of_parallelogram -->
+<!-- problem.market task 01a027a5-e8f6-7cbc-b7d0-09911b46e1b2 (supersedes 01a020fa-fb25-7875-9447-0216c090e263) · statement file QuadraticFE.lean · theorem QuadraticFE.eq_quadratic_of_parallelogram -->
 
 ## The problem
 

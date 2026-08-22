@@ -1,4 +1,4 @@
-<!-- problem.market task 01a020fa-f61e-7f3b-9bb8-d8c8f6578210 · statement file EntireLog.lean · theorem EntireLog.exists_entire_log -->
+<!-- problem.market task 01a027a5-7326-76e3-85bc-955b5a0098f6 (supersedes 01a020fa-f61e-7f3b-9bb8-d8c8f6578210) · statement file EntireLog.lean · theorem EntireLog.exists_entire_log -->
 
 ## The problem
 

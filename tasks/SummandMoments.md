@@ -1,4 +1,4 @@
-<!-- problem.market task 01a020fa-f99f-7cb4-b04e-3b23fef3cc30 · statement file SummandMoments.lean · theorem SummandMoments.integrableExpSet_eq_univ -->
+<!-- problem.market task 01a027a5-c395-7894-a179-dae5e2abe29f (supersedes 01a020fa-f99f-7cb4-b04e-3b23fef3cc30) · statement file SummandMoments.lean · theorem SummandMoments.integrableExpSet_eq_univ -->
 
 ## The problem
 
